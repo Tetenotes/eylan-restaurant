@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState, type FormEvent } from "react";
@@ -90,7 +89,7 @@ export default function ReservationForm() {
         <h2 className="display-heading">
           Save your place.
           <br />
-          <em>We'll take care of the rest.</em>
+          <em>We&apos;ll take care of the rest.</em>
         </h2>
 
         <p className="body-copy">
