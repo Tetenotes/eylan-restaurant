@@ -1,4 +1,3 @@
-
 import type { Metadata } from "next";
 import Link from "next/link";
 import {
@@ -109,7 +108,7 @@ export default function ReservationsPage() {
             <p className="charge-price">$25</p>
             <p>
               Per guest for late cancellations or missed reservations,
-              subject to the restaurant's cancellation policy.
+              subject to the restaurant&apos;s cancellation policy.
             </p>
           </article>
         </div>
