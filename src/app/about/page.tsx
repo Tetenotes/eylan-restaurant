@@ -1,4 +1,3 @@
-
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -273,6 +272,7 @@ export default function AboutPage() {
         <div className="about-closing-image">
           <Image
             src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+            alt="Elegant hotel and restaurant interior"
             fill
             sizes="(max-width: 760px) 100vw, 45vw"
           />
