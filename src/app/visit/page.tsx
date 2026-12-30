@@ -1,4 +1,4 @@
-
+```tsx
 import type { Metadata } from "next";
 import Link from "next/link";
 import {
@@ -44,7 +44,7 @@ export default function VisitPage() {
         <p className="eyebrow">Come find us</p>
 
         <h1>
-          We'd love
+          We&apos;d love
           <br />
           <em>to see you.</em>
         </h1>
@@ -180,7 +180,7 @@ export default function VisitPage() {
         <p className="eyebrow light">Make an evening of it</p>
 
         <h2>
-          We'll save you
+          We&apos;ll save you
           <br />
           <em>a seat.</em>
         </h2>
@@ -192,3 +192,4 @@ export default function VisitPage() {
     </>
   );
 }
+```
