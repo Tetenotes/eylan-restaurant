@@ -1,0 +1,255 @@
+
+.track-page {
+  min-height: 100vh;
+  padding: 80px 20px;
+  background: #f8f7f3;
+  color: #242424;
+}
+
+.track-container {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.track-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 55px;
+  color: #666;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.track-back:hover {
+  color: #111;
+}
+
+.track-heading {
+  margin-bottom: 35px;
+  text-align: center;
+}
+
+.track-eyebrow {
+  margin-bottom: 14px;
+  color: #927b59;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.track-heading h1 {
+  margin-bottom: 15px;
+  font-family: Georgia, serif;
+  font-size: clamp(32px, 6vw, 46px);
+  font-weight: 400;
+}
+
+.track-heading p {
+  max-width: 440px;
+  margin: 0 auto;
+  color: #777;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.track-form-card,
+.track-result {
+  padding: 35px;
+  border: 1px solid #e8e5df;
+  border-radius: 5px;
+  background: #fff;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.035);
+}
+
+.track-field {
+  margin-bottom: 22px;
+}
+
+.track-field label {
+  display: block;
+  margin-bottom: 9px;
+  color: #333;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.track-field input {
+  width: 100%;
+  min-height: 49px;
+  padding: 12px 14px;
+  border: 1px solid #dedbd5;
+  border-radius: 3px;
+  outline: none;
+  background: #fff;
+  color: #222;
+  font-size: 14px;
+  transition: border-color 0.2s;
+}
+
+.track-field input:focus {
+  border-color: #927b59;
+}
+
+.track-submit {
+  display: flex;
+  width: 100%;
+  min-height: 50px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: 0;
+  border-radius: 3px;
+  background: #252525;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.track-submit:hover {
+  background: #927b59;
+}
+
+.track-submit:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.track-message {
+  margin-bottom: 20px;
+  padding: 13px 15px;
+  border-radius: 3px;
+  background: #fff0ef;
+  color: #a33b32;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.track-result {
+  margin-top: 28px;
+}
+
+.track-result-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 24px;
+}
+
+.track-reference-label,
+.track-detail-label {
+  color: #888;
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.track-reference {
+  margin-top: 7px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.track-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 13px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.track-status-pending {
+  background: #fff5df;
+  color: #91621b;
+}
+
+.track-status-confirmed {
+  background: #e9f5eb;
+  color: #286b39;
+}
+
+.track-status-declined,
+.track-status-cancelled {
+  background: #fcebea;
+  color: #a33b32;
+}
+
+.track-status-message {
+  margin-bottom: 25px;
+  padding: 15px;
+  border-radius: 3px;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.track-details {
+  display: grid;
+  gap: 22px;
+}
+
+.track-detail {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.track-detail-icon {
+  display: flex;
+  width: 40px;
+  height: 40px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #f4f1eb;
+  color: #927b59;
+}
+
+.track-detail-label {
+  margin-bottom: 5px;
+}
+
+.track-detail-value {
+  color: #292929;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.track-footer {
+  margin-top: 35px;
+  text-align: center;
+  color: #777;
+  font-size: 13px;
+}
+
+.track-footer a {
+  color: #292929;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+@media (max-width: 600px) {
+  .track-page {
+    padding: 45px 16px;
+  }
+
+  .track-back {
+    margin-bottom: 40px;
+  }
+
+  .track-form-card,
+  .track-result {
+    padding: 23px 19px;
+  }
+
+  .track-result-header {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,104 @@
+
+.visit-hours {
+  margin: 22px 0;
+}
+
+.visit-hours-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 11px 0;
+  border-bottom: 1px solid rgba(120, 110, 95, 0.2);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.visit-hours-row span:first-child {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.visit-hours-row span:last-child {
+  text-align: right;
+}
+
+.visit-contact-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 15px;
+  margin-top: 22px;
+}
+
+.visit-map-section {
+  padding-top: 35px;
+  padding-bottom: 70px;
+}
+
+.visit-map-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  margin-bottom: 25px;
+}
+
+.visit-map-heading h2,
+.visit-parking h2 {
+  margin: 10px 0;
+}
+
+.visit-map {
+  width: 100%;
+  height: 420px;
+  overflow: hidden;
+  border-radius: 4px;
+  background: #e9e7e1;
+}
+
+.visit-map iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.visit-parking {
+  display: flex;
+  align-items: flex-start;
+  gap: 25px;
+  padding-top: 35px;
+  padding-bottom: 75px;
+  border-top: 1px solid rgba(120, 110, 95, 0.2);
+}
+
+.visit-parking-icon {
+  flex-shrink: 0;
+  padding: 15px;
+  border: 1px solid rgba(120, 110, 95, 0.3);
+  border-radius: 50%;
+}
+
+.visit-parking .body-copy {
+  max-width: 700px;
+  line-height: 1.8;
+}
+
+@media (max-width: 700px) {
+  .visit-hours-row {
+    font-size: 12px;
+  }
+
+  .visit-map-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .visit-map {
+    height: 320px;
+  }
+
+  .visit-parking {
+    gap: 16px;
+  }
+}
